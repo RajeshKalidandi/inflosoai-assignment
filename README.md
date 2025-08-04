@@ -254,4 +254,4 @@ This project is for demonstration purposes as part of a technical assignment.
 
 ---
 
-**Built with ❤️ for the MelodyVerse music community** 🎵
+**Built with ❤️ for the Infloso AI Assignement** 🎵
